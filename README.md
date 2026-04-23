@@ -49,8 +49,8 @@ pip install customtkinter schedule requests pystray pillow
 ### 1. Clone or Download
 
 ```bash
-git clone https://github.com/your-username/class-notifier-pro.git
-cd class-notifier-pro
+git clone https://github.com/shukdevtroy/Class-Notifier-Pro.git
+cd Class-Notifier-Pro
 ```
 
 Or simply download `app.py` directly.
